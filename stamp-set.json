@@ -15,7 +15,7 @@
   "stamps": [
     {
       "id": "reply-001",
-      "file": "images/reply-001.png",
+      "file": "images/reply/reply-001.png",
       "label": "そっちじゃない",
       "use": "相手の勘違いやずれた受け取り方に、違うと返すときに。",
       "keywords": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "reply-002",
-      "file": "images/reply-002.png",
+      "file": "images/reply/reply-002.png",
       "label": "なんでやねん",
       "use": "相手のボケやおかしな話に、関西弁でつっこむときに。",
       "keywords": [
@@ -48,7 +48,7 @@
     },
     {
       "id": "reply-003",
-      "file": "images/reply-003.png",
+      "file": "images/reply/reply-003.png",
       "label": "ぺちっ",
       "use": "ふざけた相手を軽く叩いてつっこむときや、お仕置きを求められたときに。",
       "keywords": [
@@ -65,7 +65,7 @@
     },
     {
       "id": "reply-004",
-      "file": "images/reply-004.png",
+      "file": "images/reply/reply-004.png",
       "label": "ご冗談を",
       "use": "信じがたい話や冗談めいた話を、軽く受け流すときに。",
       "keywords": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "reply-005",
-      "file": "images/reply-005.png",
+      "file": "images/reply/reply-005.png",
       "label": "キック！",
       "use": "ふざけた相手やツッコミどころのある話に、勢いよく蹴りを入れるときに。",
       "keywords": [
@@ -99,7 +99,7 @@
     },
     {
       "id": "reply-006",
-      "file": "images/reply-006.png",
+      "file": "images/reply/reply-006.png",
       "label": "とうっ！",
       "use": "掛け声とともに飛び蹴りでつっこむときや、勢いよく飛び出すときに。",
       "keywords": [
@@ -115,7 +115,7 @@
     },
     {
       "id": "reply-007",
-      "file": "images/reply-007.png",
+      "file": "images/reply/reply-007.png",
       "label": "蹴るぞ",
       "use": "ふざけすぎた相手に、冗談まじりに怒ってみせるときに。",
       "keywords": [
@@ -132,7 +132,7 @@
     },
     {
       "id": "stamps-001",
-      "file": "images/stamps-001.png",
+      "file": "images/basic/stamps-001.png",
       "label": "おはよう",
       "use": "朝一番の挨拶や起きたばかりの報告に。",
       "keywords": [
@@ -146,7 +146,7 @@
     },
     {
       "id": "stamps-002",
-      "file": "images/stamps-002.png",
+      "file": "images/basic/stamps-002.png",
       "label": "OK！",
       "use": "提案を気軽に受け入れる返事に。",
       "keywords": [
@@ -160,7 +160,7 @@
     },
     {
       "id": "stamps-003",
-      "file": "images/stamps-003.png",
+      "file": "images/basic/stamps-003.png",
       "label": "ありがとう",
       "use": "親切にしてくれた人へお礼を伝えるときに。",
       "keywords": [
@@ -174,7 +174,7 @@
     },
     {
       "id": "stamps-004",
-      "file": "images/stamps-004.png",
+      "file": "images/basic/stamps-004.png",
       "label": "おつかれ",
       "use": "仕事や用事を終えた相手をねぎらうときに。",
       "keywords": [
@@ -188,7 +188,7 @@
     },
     {
       "id": "stamps-005",
-      "file": "images/stamps-005.png",
+      "file": "images/basic/stamps-005.png",
       "label": "うーん？",
       "use": "答えに迷って首をかしげるときに。",
       "keywords": [
@@ -202,7 +202,7 @@
     },
     {
       "id": "stamps-006",
-      "file": "images/stamps-006.png",
+      "file": "images/basic/stamps-006.png",
       "label": "待って！",
       "use": "いったん動きを止めてほしいときに。",
       "keywords": [
@@ -216,7 +216,7 @@
     },
     {
       "id": "stamps-007",
-      "file": "images/stamps-007.png",
+      "file": "images/basic/stamps-007.png",
       "label": "すごい！",
       "use": "思わず声が出るほど感心したときに。",
       "keywords": [
@@ -230,7 +230,7 @@
     },
     {
       "id": "stamps-008",
-      "file": "images/stamps-008.png",
+      "file": "images/basic/stamps-008.png",
       "label": "なるほど",
       "use": "説明を聞いて納得した返事に。",
       "keywords": [
@@ -244,7 +244,7 @@
     },
     {
       "id": "stamps-009",
-      "file": "images/stamps-009.png",
+      "file": "images/basic/stamps-009.png",
       "label": "確認して",
       "use": "内容に間違いがないか見てほしいときに。",
       "keywords": [
@@ -258,7 +258,7 @@
     },
     {
       "id": "stamps-010",
-      "file": "images/stamps-010.png",
+      "file": "images/basic/stamps-010.png",
       "label": "急いで！",
       "use": "時間が迫って相手を急かすときに。",
       "keywords": [
@@ -272,7 +272,7 @@
     },
     {
       "id": "stamps-011",
-      "file": "images/stamps-011.png",
+      "file": "images/basic/stamps-011.png",
       "label": "ダメ",
       "use": "してはいけないことをはっきり止めるときに。",
       "keywords": [
@@ -286,7 +286,7 @@
     },
     {
       "id": "stamps-012",
-      "file": "images/stamps-012.png",
+      "file": "images/basic/stamps-012.png",
       "label": "ごめん",
       "use": "自分の失敗を素直に謝るときに。",
       "keywords": [
@@ -300,7 +300,7 @@
     },
     {
       "id": "stamps-013",
-      "file": "images/stamps-013.png",
+      "file": "images/basic/stamps-013.png",
       "label": "いいね！",
       "use": "相手のアイデアに好意を示すときに。",
       "keywords": [
@@ -314,7 +314,7 @@
     },
     {
       "id": "stamps-014",
-      "file": "images/stamps-014.png",
+      "file": "images/basic/stamps-014.png",
       "label": "おやすみ",
       "use": "眠る前に一日の終わりを告げるときに。",
       "keywords": [
@@ -328,7 +328,7 @@
     },
     {
       "id": "stamps-015",
-      "file": "images/stamps-015.png",
+      "file": "images/basic/stamps-015.png",
       "label": "頼んだ！",
       "use": "大事な仕事を相手に託すときに。",
       "keywords": [
@@ -342,7 +342,7 @@
     },
     {
       "id": "stamps-016",
-      "file": "images/stamps-016.png",
+      "file": "images/basic/stamps-016.png",
       "label": "大好き",
       "use": "人や作品への強い愛着を伝えるときに。",
       "keywords": [
@@ -356,7 +356,7 @@
     },
     {
       "id": "stamps-017",
-      "file": "images/stamps-017.png",
+      "file": "images/basic/stamps-017.png",
       "label": "こんにちは",
       "use": "日中に人と会ったときの挨拶に。",
       "keywords": [
@@ -370,7 +370,7 @@
     },
     {
       "id": "stamps-018",
-      "file": "images/stamps-018.png",
+      "file": "images/basic/stamps-018.png",
       "label": "こんばんは",
       "use": "夜に会話を始める挨拶に。",
       "keywords": [
@@ -384,7 +384,7 @@
     },
     {
       "id": "stamps-019",
-      "file": "images/stamps-019.png",
+      "file": "images/basic/stamps-019.png",
       "label": "よろしく！",
       "use": "初対面の挨拶や一緒に何かを始めるときに。",
       "keywords": [
@@ -398,7 +398,7 @@
     },
     {
       "id": "stamps-020",
-      "file": "images/stamps-020.png",
+      "file": "images/basic/stamps-020.png",
       "label": "いってらっしゃい",
       "use": "外出する人を元気に見送るときに。",
       "keywords": [
@@ -412,7 +412,7 @@
     },
     {
       "id": "stamps-021",
-      "file": "images/stamps-021.png",
+      "file": "images/basic/stamps-021.png",
       "label": "おかえり！",
       "use": "戻ってきた人を迎える返事に。",
       "keywords": [
@@ -426,7 +426,7 @@
     },
     {
       "id": "stamps-022",
-      "file": "images/stamps-022.png",
+      "file": "images/basic/stamps-022.png",
       "label": "了解",
       "use": "依頼や連絡を受け取ったと簡潔に伝えるときに。",
       "keywords": [
@@ -440,7 +440,7 @@
     },
     {
       "id": "stamps-023",
-      "file": "images/stamps-023.png",
+      "file": "images/basic/stamps-023.png",
       "label": "わかった",
       "use": "説明や事情を理解したと伝えるときに。",
       "keywords": [
@@ -454,7 +454,7 @@
     },
     {
       "id": "stamps-024",
-      "file": "images/stamps-024.png",
+      "file": "images/basic/stamps-024.png",
       "label": "はーい",
       "use": "呼びかけに明るく応じるときに。",
       "keywords": [
@@ -468,7 +468,7 @@
     },
     {
       "id": "stamps-025",
-      "file": "images/stamps-025.png",
+      "file": "images/basic/stamps-025.png",
       "label": "進めて！",
       "use": "提案どおりに作業を続けてほしいときに。",
       "keywords": [
@@ -482,7 +482,7 @@
     },
     {
       "id": "stamps-026",
-      "file": "images/stamps-026.png",
+      "file": "images/basic/stamps-026.png",
       "label": "任せた！",
       "use": "相手を信頼して判断を委ねるときに。",
       "keywords": [
@@ -496,7 +496,7 @@
     },
     {
       "id": "stamps-027",
-      "file": "images/stamps-027.png",
+      "file": "images/basic/stamps-027.png",
       "label": "お願い！",
       "use": "相手に何かを頼みたいときに。",
       "keywords": [
@@ -510,7 +510,7 @@
     },
     {
       "id": "stamps-028",
-      "file": "images/stamps-028.png",
+      "file": "images/basic/stamps-028.png",
       "label": "助かる！",
       "use": "相手の申し出で負担が軽くなったときに。",
       "keywords": [
@@ -524,7 +524,7 @@
     },
     {
       "id": "stamps-029",
-      "file": "images/stamps-029.png",
+      "file": "images/basic/stamps-029.png",
       "label": "さすが！",
       "use": "期待どおりの実力を見せた相手をたたえるときに。",
       "keywords": [
@@ -538,7 +538,7 @@
     },
     {
       "id": "stamps-030",
-      "file": "images/stamps-030.png",
+      "file": "images/basic/stamps-030.png",
       "label": "天才！",
       "use": "発想の秀逸さを大げさに褒めるときに。",
       "keywords": [
@@ -552,7 +552,7 @@
     },
     {
       "id": "stamps-031",
-      "file": "images/stamps-031.png",
+      "file": "images/basic/stamps-031.png",
       "label": "えらい！",
       "use": "地道な努力や小さな達成を褒めるときに。",
       "keywords": [
@@ -566,7 +566,7 @@
     },
     {
       "id": "stamps-032",
-      "file": "images/stamps-032.png",
+      "file": "images/basic/stamps-032.png",
       "label": "最高！",
       "use": "これ以上ない満足を伝えるときに。",
       "keywords": [
@@ -580,7 +580,7 @@
     },
     {
       "id": "stamps-033",
-      "file": "images/stamps-033.png",
+      "file": "images/basic/stamps-033.png",
       "label": "やったー！",
       "use": "目標がかなった喜びを叫ぶときに。",
       "keywords": [
@@ -594,7 +594,7 @@
     },
     {
       "id": "stamps-034",
-      "file": "images/stamps-034.png",
+      "file": "images/basic/stamps-034.png",
       "label": "うれしい",
       "use": "心が弾むような喜びを伝えるときに。",
       "keywords": [
@@ -608,7 +608,7 @@
     },
     {
       "id": "stamps-035",
-      "file": "images/stamps-035.png",
+      "file": "images/basic/stamps-035.png",
       "label": "たのしい",
       "use": "遊びや作業を楽しんでいる報告に。",
       "keywords": [
@@ -622,7 +622,7 @@
     },
     {
       "id": "stamps-036",
-      "file": "images/stamps-036.png",
+      "file": "images/basic/stamps-036.png",
       "label": "わくわく",
       "use": "これから起きることが楽しみなときに。",
       "keywords": [
@@ -636,7 +636,7 @@
     },
     {
       "id": "stamps-037",
-      "file": "images/stamps-037.png",
+      "file": "images/basic/stamps-037.png",
       "label": "ふふっ",
       "use": "思わず小さく笑ってしまう話に。",
       "keywords": [
@@ -650,7 +650,7 @@
     },
     {
       "id": "stamps-038",
-      "file": "images/stamps-038.png",
+      "file": "images/basic/stamps-038.png",
       "label": "笑",
       "use": "冗談や面白い出来事への笑い声に。",
       "keywords": [
@@ -664,7 +664,7 @@
     },
     {
       "id": "stamps-039",
-      "file": "images/stamps-039.png",
+      "file": "images/basic/stamps-039.png",
       "label": "えっ？",
       "use": "予想外の一言に聞き返すときに。",
       "keywords": [
@@ -678,7 +678,7 @@
     },
     {
       "id": "stamps-040",
-      "file": "images/stamps-040.png",
+      "file": "images/basic/stamps-040.png",
       "label": "まじ？",
       "use": "信じられない知らせに驚いて聞き返すときに。",
       "keywords": [
@@ -692,7 +692,7 @@
     },
     {
       "id": "stamps-041",
-      "file": "images/stamps-041.png",
+      "file": "images/basic/stamps-041.png",
       "label": "びっくり",
       "use": "突然の出来事に驚いたときに。",
       "keywords": [
@@ -706,7 +706,7 @@
     },
     {
       "id": "stamps-042",
-      "file": "images/stamps-042.png",
+      "file": "images/basic/stamps-042.png",
       "label": "ほんと？",
       "use": "うれしい知らせや意外な話の真偽を聞くときに。",
       "keywords": [
@@ -720,7 +720,7 @@
     },
     {
       "id": "stamps-043",
-      "file": "images/stamps-043.png",
+      "file": "images/basic/stamps-043.png",
       "label": "あれ？",
       "use": "思ったことと違って違和感を覚えたときに。",
       "keywords": [
@@ -734,7 +734,7 @@
     },
     {
       "id": "stamps-044",
-      "file": "images/stamps-044.png",
+      "file": "images/basic/stamps-044.png",
       "label": "なんで？",
       "use": "原因や理由がわからず尋ねるときに。",
       "keywords": [
@@ -748,7 +748,7 @@
     },
     {
       "id": "stamps-045",
-      "file": "images/stamps-045.png",
+      "file": "images/basic/stamps-045.png",
       "label": "困った",
       "use": "対応に行き詰まって助けがほしいときに。",
       "keywords": [
@@ -762,7 +762,7 @@
     },
     {
       "id": "stamps-046",
-      "file": "images/stamps-046.png",
+      "file": "images/basic/stamps-046.png",
       "label": "むむむ",
       "use": "難しい問題を前にうなるときに。",
       "keywords": [
@@ -776,7 +776,7 @@
     },
     {
       "id": "stamps-047",
-      "file": "images/stamps-047.png",
+      "file": "images/basic/stamps-047.png",
       "label": "考え中",
       "use": "結論を出さずに考えていると伝えるときに。",
       "keywords": [
@@ -790,7 +790,7 @@
     },
     {
       "id": "stamps-048",
-      "file": "images/stamps-048.png",
+      "file": "images/basic/stamps-048.png",
       "label": "ひらめいた！",
       "use": "解決策や面白い案を思いついたときに。",
       "keywords": [
@@ -804,7 +804,7 @@
     },
     {
       "id": "stamps-049",
-      "file": "images/stamps-049.png",
+      "file": "images/basic/stamps-049.png",
       "label": "調べて",
       "use": "わからないことを調べてほしいときに。",
       "keywords": [
@@ -818,7 +818,7 @@
     },
     {
       "id": "stamps-050",
-      "file": "images/stamps-050.png",
+      "file": "images/basic/stamps-050.png",
       "label": "見て！",
       "use": "写真や発見に注目してもらいたいときに。",
       "keywords": [
@@ -832,7 +832,7 @@
     },
     {
       "id": "stamps-051",
-      "file": "images/stamps-051.png",
+      "file": "images/basic/stamps-051.png",
       "label": "見てる",
       "use": "配信や状況を見守っていると伝えるときに。",
       "keywords": [
@@ -846,7 +846,7 @@
     },
     {
       "id": "stamps-052",
-      "file": "images/stamps-052.png",
+      "file": "images/basic/stamps-052.png",
       "label": "待ってる",
       "use": "返事や到着を楽しみに待つときに。",
       "keywords": [
@@ -860,7 +860,7 @@
     },
     {
       "id": "stamps-053",
-      "file": "images/stamps-053.png",
+      "file": "images/basic/stamps-053.png",
       "label": "まだ？",
       "use": "待ちきれずに進み具合を聞くときに。",
       "keywords": [
@@ -874,7 +874,7 @@
     },
     {
       "id": "stamps-054",
-      "file": "images/stamps-054.png",
+      "file": "images/basic/stamps-054.png",
       "label": "あとで",
       "use": "対応を後に回したいときに。",
       "keywords": [
@@ -888,7 +888,7 @@
     },
     {
       "id": "stamps-055",
-      "file": "images/stamps-055.png",
+      "file": "images/basic/stamps-055.png",
       "label": "今行く！",
       "use": "待ち合わせに向かい始めたと伝えるときに。",
       "keywords": [
@@ -902,7 +902,7 @@
     },
     {
       "id": "stamps-056",
-      "file": "images/stamps-056.png",
+      "file": "images/basic/stamps-056.png",
       "label": "着いた",
       "use": "目的地への到着を知らせるときに。",
       "keywords": [
@@ -916,7 +916,7 @@
     },
     {
       "id": "stamps-057",
-      "file": "images/stamps-057.png",
+      "file": "images/basic/stamps-057.png",
       "label": "出かける",
       "use": "家を出て外へ行くと伝えるときに。",
       "keywords": [
@@ -930,7 +930,7 @@
     },
     {
       "id": "stamps-058",
-      "file": "images/stamps-058.png",
+      "file": "images/basic/stamps-058.png",
       "label": "ただいま",
       "use": "家や会話に戻った挨拶に。",
       "keywords": [
@@ -944,7 +944,7 @@
     },
     {
       "id": "stamps-059",
-      "file": "images/stamps-059.png",
+      "file": "images/basic/stamps-059.png",
       "label": "休憩",
       "use": "作業を中断してひと息つくときに。",
       "keywords": [
@@ -958,7 +958,7 @@
     },
     {
       "id": "stamps-060",
-      "file": "images/stamps-060.png",
+      "file": "images/basic/stamps-060.png",
       "label": "ねむい",
       "use": "眠気を感じてぼんやりしているときに。",
       "keywords": [
@@ -972,7 +972,7 @@
     },
     {
       "id": "stamps-061",
-      "file": "images/stamps-061.png",
+      "file": "images/basic/stamps-061.png",
       "label": "おなかすいた",
       "use": "食事が待ち遠しいほど空腹なときに。",
       "keywords": [
@@ -986,7 +986,7 @@
     },
     {
       "id": "stamps-062",
-      "file": "images/stamps-062.png",
+      "file": "images/basic/stamps-062.png",
       "label": "いただきます",
       "use": "食事の写真と一緒に食べ始めを知らせるときに。",
       "keywords": [
@@ -1000,7 +1000,7 @@
     },
     {
       "id": "stamps-063",
-      "file": "images/stamps-063.png",
+      "file": "images/basic/stamps-063.png",
       "label": "ごちそうさま",
       "use": "食事を終えて満足やお礼を伝えるときに。",
       "keywords": [
@@ -1014,7 +1014,7 @@
     },
     {
       "id": "stamps-064",
-      "file": "images/stamps-064.png",
+      "file": "images/basic/stamps-064.png",
       "label": "コーヒー",
       "use": "コーヒーを飲んでくつろぐときに。",
       "keywords": [
@@ -1028,7 +1028,7 @@
     },
     {
       "id": "stamps-065",
-      "file": "images/stamps-065.png",
+      "file": "images/basic/stamps-065.png",
       "label": "お茶しよ",
       "use": "お茶や休憩に相手を誘うときに。",
       "keywords": [
@@ -1042,7 +1042,7 @@
     },
     {
       "id": "stamps-066",
-      "file": "images/stamps-066.png",
+      "file": "images/basic/stamps-066.png",
       "label": "がんばれ！",
       "use": "挑戦する相手を励ますときに。",
       "keywords": [
@@ -1056,7 +1056,7 @@
     },
     {
       "id": "stamps-067",
-      "file": "images/stamps-067.png",
+      "file": "images/basic/stamps-067.png",
       "label": "ファイト！",
       "use": "あと少し頑張る相手に気合いを送るときに。",
       "keywords": [
@@ -1070,7 +1070,7 @@
     },
     {
       "id": "stamps-068",
-      "file": "images/stamps-068.png",
+      "file": "images/basic/stamps-068.png",
       "label": "がんばる",
       "use": "自分がこれから努力すると宣言するときに。",
       "keywords": [
@@ -1084,7 +1084,7 @@
     },
     {
       "id": "stamps-069",
-      "file": "images/stamps-069.png",
+      "file": "images/basic/stamps-069.png",
       "label": "集中",
       "use": "気を散らさずに取り組みたいときに。",
       "keywords": [
@@ -1098,7 +1098,7 @@
     },
     {
       "id": "stamps-070",
-      "file": "images/stamps-070.png",
+      "file": "images/basic/stamps-070.png",
       "label": "作業中",
       "use": "手が離せないほど作業しているときに。",
       "keywords": [
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "stamps-071",
-      "file": "images/stamps-071.png",
+      "file": "images/basic/stamps-071.png",
       "label": "会議中",
       "use": "打ち合わせで返事が遅れるときに。",
       "keywords": [
@@ -1126,7 +1126,7 @@
     },
     {
       "id": "stamps-072",
-      "file": "images/stamps-072.png",
+      "file": "images/basic/stamps-072.png",
       "label": "電話する",
       "use": "電話で話す予定を伝えるときに。",
       "keywords": [
@@ -1140,7 +1140,7 @@
     },
     {
       "id": "stamps-073",
-      "file": "images/stamps-073.png",
+      "file": "images/basic/stamps-073.png",
       "label": "メールした",
       "use": "メールで連絡を済ませた報告に。",
       "keywords": [
@@ -1154,7 +1154,7 @@
     },
     {
       "id": "stamps-074",
-      "file": "images/stamps-074.png",
+      "file": "images/basic/stamps-074.png",
       "label": "送った！",
       "use": "資料やメッセージの送信を知らせるときに。",
       "keywords": [
@@ -1168,7 +1168,7 @@
     },
     {
       "id": "stamps-075",
-      "file": "images/stamps-075.png",
+      "file": "images/basic/stamps-075.png",
       "label": "届いた",
       "use": "荷物や連絡を受け取った報告に。",
       "keywords": [
@@ -1182,7 +1182,7 @@
     },
     {
       "id": "stamps-076",
-      "file": "images/stamps-076.png",
+      "file": "images/basic/stamps-076.png",
       "label": "完了！",
       "use": "作業が無事に終わったと知らせるときに。",
       "keywords": [
@@ -1196,7 +1196,7 @@
     },
     {
       "id": "stamps-077",
-      "file": "images/stamps-077.png",
+      "file": "images/basic/stamps-077.png",
       "label": "承認",
       "use": "提案や申請に正式に同意するときに。",
       "keywords": [
@@ -1210,7 +1210,7 @@
     },
     {
       "id": "stamps-078",
-      "file": "images/stamps-078.png",
+      "file": "images/basic/stamps-078.png",
       "label": "却下",
       "use": "提案や申請を受け入れないと伝えるときに。",
       "keywords": [
@@ -1224,7 +1224,7 @@
     },
     {
       "id": "stamps-079",
-      "file": "images/stamps-079.png",
+      "file": "images/basic/stamps-079.png",
       "label": "保留",
       "use": "判断をいったん先送りするときに。",
       "keywords": [
@@ -1238,7 +1238,7 @@
     },
     {
       "id": "stamps-080",
-      "file": "images/stamps-080.png",
+      "file": "images/basic/stamps-080.png",
       "label": "要注意",
       "use": "見落としや危険に注意を促すときに。",
       "keywords": [
@@ -1252,7 +1252,7 @@
     },
     {
       "id": "stamps-081",
-      "file": "images/stamps-081.png",
+      "file": "images/basic/stamps-081.png",
       "label": "緊急！",
       "use": "すぐに対応が必要な事態を知らせるときに。",
       "keywords": [
@@ -1266,7 +1266,7 @@
     },
     {
       "id": "stamps-082",
-      "file": "images/stamps-082.png",
+      "file": "images/basic/stamps-082.png",
       "label": "大丈夫？",
       "use": "体調や状況を心配して尋ねるときに。",
       "keywords": [
@@ -1280,7 +1280,7 @@
     },
     {
       "id": "stamps-083",
-      "file": "images/stamps-083.png",
+      "file": "images/basic/stamps-083.png",
       "label": "大丈夫",
       "use": "問題がないと伝えて安心させるときに。",
       "keywords": [
@@ -1294,7 +1294,7 @@
     },
     {
       "id": "stamps-084",
-      "file": "images/stamps-084.png",
+      "file": "images/basic/stamps-084.png",
       "label": "気にしないで",
       "use": "謝る相手に気遣いは不要だと伝えるときに。",
       "keywords": [
@@ -1308,7 +1308,7 @@
     },
     {
       "id": "stamps-085",
-      "file": "images/stamps-085.png",
+      "file": "images/basic/stamps-085.png",
       "label": "しょんぼり",
       "use": "期待が外れて元気をなくしたときに。",
       "keywords": [
@@ -1322,7 +1322,7 @@
     },
     {
       "id": "stamps-086",
-      "file": "images/stamps-086.png",
+      "file": "images/basic/stamps-086.png",
       "label": "えーん",
       "use": "悲しくて声を上げて泣きたいときに。",
       "keywords": [
@@ -1336,7 +1336,7 @@
     },
     {
       "id": "stamps-087",
-      "file": "images/stamps-087.png",
+      "file": "images/basic/stamps-087.png",
       "label": "ぷんぷん",
       "use": "怒っていることを少しおどけて伝えるときに。",
       "keywords": [
@@ -1350,7 +1350,7 @@
     },
     {
       "id": "stamps-088",
-      "file": "images/stamps-088.png",
+      "file": "images/basic/stamps-088.png",
       "label": "むっ",
       "use": "ささいなことに腹を立てたときに。",
       "keywords": [
@@ -1364,7 +1364,7 @@
     },
     {
       "id": "stamps-089",
-      "file": "images/stamps-089.png",
+      "file": "images/basic/stamps-089.png",
       "label": "ガーン",
       "use": "悪い知らせに衝撃を受けたときに。",
       "keywords": [
@@ -1378,7 +1378,7 @@
     },
     {
       "id": "stamps-090",
-      "file": "images/stamps-090.png",
+      "file": "images/basic/stamps-090.png",
       "label": "てへっ",
       "use": "うっかりした失敗を笑ってごまかすときに。",
       "keywords": [
@@ -1392,7 +1392,7 @@
     },
     {
       "id": "stamps-091",
-      "file": "images/stamps-091.png",
+      "file": "images/basic/stamps-091.png",
       "label": "どやっ",
       "use": "成果を得意げに見せるときに。",
       "keywords": [
@@ -1406,7 +1406,7 @@
     },
     {
       "id": "stamps-092",
-      "file": "images/stamps-092.png",
+      "file": "images/basic/stamps-092.png",
       "label": "えへへ",
       "use": "褒められてうれしそうに笑うときに。",
       "keywords": [
@@ -1420,7 +1420,7 @@
     },
     {
       "id": "stamps-093",
-      "file": "images/stamps-093.png",
+      "file": "images/basic/stamps-093.png",
       "label": "照れる",
       "use": "好意を向けられて恥ずかしいときに。",
       "keywords": [
@@ -1434,7 +1434,7 @@
     },
     {
       "id": "stamps-094",
-      "file": "images/stamps-094.png",
+      "file": "images/basic/stamps-094.png",
       "label": "ぎゅー",
       "use": "抱きしめて愛情や安心を届けたいときに。",
       "keywords": [
@@ -1448,7 +1448,7 @@
     },
     {
       "id": "stamps-095",
-      "file": "images/stamps-095.png",
+      "file": "images/basic/stamps-095.png",
       "label": "感謝",
       "use": "支えてくれた人に改めてお礼を述べるときに。",
       "keywords": [
@@ -1462,7 +1462,7 @@
     },
     {
       "id": "stamps-096",
-      "file": "images/stamps-096.png",
+      "file": "images/basic/stamps-096.png",
       "label": "おめでとう！",
       "use": "誕生日や達成をお祝いするときに。",
       "keywords": [
@@ -1476,7 +1476,7 @@
     },
     {
       "id": "stamps-097",
-      "file": "images/stamps-097.png",
+      "file": "images/basic/stamps-097.png",
       "label": "乾杯！",
       "use": "飲み物を掲げて一緒に祝うときに。",
       "keywords": [
@@ -1490,7 +1490,7 @@
     },
     {
       "id": "stamps-098",
-      "file": "images/stamps-098.png",
+      "file": "images/basic/stamps-098.png",
       "label": "よいお年を",
       "use": "年内最後の挨拶を交わすときに。",
       "keywords": [
@@ -1504,7 +1504,7 @@
     },
     {
       "id": "stamps-099",
-      "file": "images/stamps-099.png",
+      "file": "images/basic/stamps-099.png",
       "label": "あけおめ",
       "use": "新年の挨拶を気軽に交わすときに。",
       "keywords": [
@@ -1518,7 +1518,7 @@
     },
     {
       "id": "stamps-100",
-      "file": "images/stamps-100.png",
+      "file": "images/basic/stamps-100.png",
       "label": "またね",
       "use": "別れ際に次の再会を楽しみにするときに。",
       "keywords": [
@@ -1532,7 +1532,7 @@
     },
     {
       "id": "x-001",
-      "file": "images/x-001.png",
+      "file": "images/x/x-001.png",
       "label": "ほんまこれ",
       "use": "引用した投稿が自分の気持ちをそのまま表しているときに。",
       "keywords": [
@@ -1546,7 +1546,7 @@
     },
     {
       "id": "x-002",
-      "file": "images/x-002.png",
+      "file": "images/x/x-002.png",
       "label": "ほんまそれ",
       "use": "相手の一言に心から同意して相づちを打つときに。",
       "keywords": [
@@ -1560,7 +1560,7 @@
     },
     {
       "id": "x-003",
-      "file": "images/x-003.png",
+      "file": "images/x/x-003.png",
       "label": "それはそう",
       "use": "反論できない正論をさらっと認めるときに。",
       "keywords": [
@@ -1574,7 +1574,7 @@
     },
     {
       "id": "x-004",
-      "file": "images/x-004.png",
+      "file": "images/x/x-004.png",
       "label": "マジかー",
       "use": "意外な事実を知って驚きや落胆が漏れたときに。",
       "keywords": [
@@ -1588,7 +1588,7 @@
     },
     {
       "id": "x-005",
-      "file": "images/x-005.png",
+      "file": "images/x/x-005.png",
       "label": "やっぱそうかー",
       "use": "薄々感じていた予想が当たったときに。",
       "keywords": [
@@ -1602,7 +1602,7 @@
     },
     {
       "id": "x-006",
-      "file": "images/x-006.png",
+      "file": "images/x/x-006.png",
       "label": "わいも",
       "use": "自分も同じだと気軽に便乗するときに。",
       "keywords": [
@@ -1616,7 +1616,7 @@
     },
     {
       "id": "x-007",
-      "file": "images/x-007.png",
+      "file": "images/x/x-007.png",
       "label": "うらやま！",
       "use": "相手の幸運や入手報告をうらやむときに。",
       "keywords": [
@@ -1630,7 +1630,7 @@
     },
     {
       "id": "x-008",
-      "file": "images/x-008.png",
+      "file": "images/x/x-008.png",
       "label": "えらい！！！",
       "use": "地道な行動を全力で褒めちぎるときに。",
       "keywords": [
@@ -1644,7 +1644,7 @@
     },
     {
       "id": "x-009",
-      "file": "images/x-009.png",
+      "file": "images/x/x-009.png",
       "label": "流石すぎる",
       "use": "期待を超えた腕前に感嘆するときに。",
       "keywords": [
@@ -1658,7 +1658,7 @@
     },
     {
       "id": "x-010",
-      "file": "images/x-010.png",
+      "file": "images/x/x-010.png",
       "label": "期待age",
       "use": "続報への期待を込めて話題を盛り上げるときに。",
       "keywords": [
@@ -1672,7 +1672,7 @@
     },
     {
       "id": "x-011",
-      "file": "images/x-011.png",
+      "file": "images/x/x-011.png",
       "label": "ktk",
       "use": "待望の発表や更新が来たと興奮したときに。",
       "keywords": [
@@ -1686,7 +1686,7 @@
     },
     {
       "id": "x-012",
-      "file": "images/x-012.png",
+      "file": "images/x/x-012.png",
       "label": "まだ舞える",
       "use": "不利な状況でも逆転の余地があると奮起するときに。",
       "keywords": [
@@ -1700,7 +1700,7 @@
     },
     {
       "id": "x-013",
-      "file": "images/x-013.png",
+      "file": "images/x/x-013.png",
       "label": "無限に舞える",
       "use": "好調が続いていくらでも挑戦できそうなときに。",
       "keywords": [
@@ -1714,7 +1714,7 @@
     },
     {
       "id": "x-014",
-      "file": "images/x-014.png",
+      "file": "images/x/x-014.png",
       "label": "試してみる！",
       "use": "紹介された機能や方法を自分でも使ってみたいときに。",
       "keywords": [
@@ -1728,7 +1728,7 @@
     },
     {
       "id": "x-015",
-      "file": "images/x-015.png",
+      "file": "images/x/x-015.png",
       "label": "とりあえず買う",
       "use": "気になる商品を深く考えずに買うと決めたときに。",
       "keywords": [
@@ -1742,7 +1742,7 @@
     },
     {
       "id": "x-016",
-      "file": "images/x-016.png",
+      "file": "images/x/x-016.png",
       "label": "AIに頼む",
       "use": "面倒な作業や疑問を AI に任せるときに。",
       "keywords": [
@@ -1756,7 +1756,7 @@
     },
     {
       "id": "x-017",
-      "file": "images/x-017.png",
+      "file": "images/x/x-017.png",
       "label": "ポンコツ…",
       "use": "期待した働きができない自分や機器をぼやくときに。",
       "keywords": [
@@ -1770,7 +1770,7 @@
     },
     {
       "id": "x-018",
-      "file": "images/x-018.png",
+      "file": "images/x/x-018.png",
       "label": "ナーフされた",
       "use": "更新で性能や使い勝手が落ちたと嘆くときに。",
       "keywords": [
@@ -1784,7 +1784,7 @@
     },
     {
       "id": "x-019",
-      "file": "images/x-019.png",
+      "file": "images/x/x-019.png",
       "label": "虚無",
       "use": "何も残らずむなしい気持ちになったときに。",
       "keywords": [
@@ -1798,7 +1798,7 @@
     },
     {
       "id": "x-020",
-      "file": "images/x-020.png",
+      "file": "images/x/x-020.png",
       "label": "コレハヒドイ",
       "use": "あまりにひどい有様を見てあきれたときに。",
       "keywords": [
@@ -1812,7 +1812,7 @@
     },
     {
       "id": "x-021",
-      "file": "images/x-021.png",
+      "file": "images/x/x-021.png",
       "label": "カスすぎる",
       "use": "品質や対応への強い不満を荒い口調で吐き出すときに。",
       "keywords": [
@@ -1826,7 +1826,7 @@
     },
     {
       "id": "x-022",
-      "file": "images/x-022.png",
+      "file": "images/x/x-022.png",
       "label": "劇物すぎる",
       "use": "内容の刺激や癖が強烈で扱いに困るときに。",
       "keywords": [
@@ -1840,7 +1840,7 @@
     },
     {
       "id": "x-023",
-      "file": "images/x-023.png",
+      "file": "images/x/x-023.png",
       "label": "シランカッタ",
       "use": "今まで知らなかった事実に驚いたときに。",
       "keywords": [
@@ -1854,7 +1854,7 @@
     },
     {
       "id": "x-024",
-      "file": "images/x-024.png",
+      "file": "images/x/x-024.png",
       "label": "ドウイウコトナノ",
       "use": "理解しがたい展開に困惑して説明を求めるときに。",
       "keywords": [
@@ -1868,7 +1868,7 @@
     },
     {
       "id": "x-025",
-      "file": "images/x-025.png",
+      "file": "images/x/x-025.png",
       "label": "orz",
       "use": "失敗でがっくり膝をつくほど落胆したときに。",
       "keywords": [
@@ -1882,7 +1882,7 @@
     },
     {
       "id": "x-026",
-      "file": "images/x-026.png",
+      "file": "images/x/x-026.png",
       "label": "つらい…",
       "use": "しんどい状況に弱音を吐きたいときに。",
       "keywords": [
@@ -1896,7 +1896,7 @@
     },
     {
       "id": "x-027",
-      "file": "images/x-027.png",
+      "file": "images/x/x-027.png",
       "label": "闇",
       "use": "表に出ない複雑な事情を感じ取ったときに。",
       "keywords": [
@@ -1910,7 +1910,7 @@
     },
     {
       "id": "x-028",
-      "file": "images/x-028.png",
+      "file": "images/x/x-028.png",
       "label": "一寸先は闇",
       "use": "先のことは全く読めないと実感したときに。",
       "keywords": [
@@ -1924,7 +1924,7 @@
     },
     {
       "id": "x-029",
-      "file": "images/x-029.png",
+      "file": "images/x/x-029.png",
       "label": "ジゴク",
       "use": "目を覆うような惨状や苦しい作業が続くときに。",
       "keywords": [
@@ -1938,7 +1938,7 @@
     },
     {
       "id": "x-030",
-      "file": "images/x-030.png",
+      "file": "images/x/x-030.png",
       "label": "電池切れ",
       "use": "気力や体力をすっかり使い果たしたときに。",
       "keywords": [
@@ -1952,7 +1952,7 @@
     },
     {
       "id": "x-031",
-      "file": "images/x-031.png",
+      "file": "images/x/x-031.png",
       "label": "なんもできん",
       "use": "疲労や障害で何も手につかないときに。",
       "keywords": [
@@ -1966,7 +1966,7 @@
     },
     {
       "id": "x-032",
-      "file": "images/x-032.png",
+      "file": "images/x/x-032.png",
       "label": "ねむ…",
       "use": "眠すぎて短くつぶやくのが精一杯なときに。",
       "keywords": [
@@ -1980,7 +1980,7 @@
     },
     {
       "id": "x-033",
-      "file": "images/x-033.png",
+      "file": "images/x/x-033.png",
       "label": "お布団にイン",
       "use": "布団に潜り込んだことを報告するときに。",
       "keywords": [
@@ -1994,7 +1994,7 @@
     },
     {
       "id": "x-034",
-      "file": "images/x-034.png",
+      "file": "images/x/x-034.png",
       "label": "寝まくった",
       "use": "長時間眠って起きたあとの報告に。",
       "keywords": [
@@ -2008,7 +2008,7 @@
     },
     {
       "id": "x-035",
-      "file": "images/x-035.png",
+      "file": "images/x/x-035.png",
       "label": "ゆあがり",
       "use": "入浴や温泉のあとのさっぱりした気分に。",
       "keywords": [
@@ -2022,7 +2022,7 @@
     },
     {
       "id": "x-036",
-      "file": "images/x-036.png",
+      "file": "images/x/x-036.png",
       "label": "ひるめし",
       "use": "昼に食べるものを気軽に紹介するときに。",
       "keywords": [
@@ -2036,7 +2036,7 @@
     },
     {
       "id": "x-037",
-      "file": "images/x-037.png",
+      "file": "images/x/x-037.png",
       "label": "きたく！",
       "use": "外出先から家に帰り着いた報告に。",
       "keywords": [
@@ -2050,7 +2050,7 @@
     },
     {
       "id": "x-038",
-      "file": "images/x-038.png",
+      "file": "images/x/x-038.png",
       "label": "しゅっぱつ",
       "use": "これから目的地に向けて出発するときに。",
       "keywords": [
@@ -2064,7 +2064,7 @@
     },
     {
       "id": "x-039",
-      "file": "images/x-039.png",
+      "file": "images/x/x-039.png",
       "label": "カフェにイン",
       "use": "喫茶店に入って休憩や作業を始めるときに。",
       "keywords": [
@@ -2078,7 +2078,7 @@
     },
     {
       "id": "x-040",
-      "file": "images/x-040.png",
+      "file": "images/x/x-040.png",
       "label": "いえす！",
       "use": "相手の問いに勢いよく肯定で答えるときに。",
       "keywords": [
@@ -2092,7 +2092,7 @@
     },
     {
       "id": "x-041",
-      "file": "images/x-041.png",
+      "file": "images/x/x-041.png",
       "label": "これでいくぜ！",
       "use": "複数の案から方針を決めて宣言するときに。",
       "keywords": [
@@ -2106,7 +2106,7 @@
     },
     {
       "id": "x-042",
-      "file": "images/x-042.png",
+      "file": "images/x/x-042.png",
       "label": "よかった！",
       "use": "気掛かりなことが無事に済んでほっとしたときに。",
       "keywords": [
@@ -2120,7 +2120,7 @@
     },
     {
       "id": "x-043",
-      "file": "images/x-043.png",
+      "file": "images/x/x-043.png",
       "label": "がんばれ！！！",
       "use": "踏ん張りどころの相手に大声でエールを送るときに。",
       "keywords": [
@@ -2134,7 +2134,7 @@
     },
     {
       "id": "x-044",
-      "file": "images/x-044.png",
+      "file": "images/x/x-044.png",
       "label": "常在戦場",
       "use": "いつでも気を抜けない緊張感を表すときに。",
       "keywords": [
@@ -2148,7 +2148,7 @@
     },
     {
       "id": "x-045",
-      "file": "images/x-045.png",
+      "file": "images/x/x-045.png",
       "label": "AGI！",
       "use": "人間並みに幅広い仕事をこなす AI に驚いたときに。",
       "keywords": [
@@ -2162,7 +2162,7 @@
     },
     {
       "id": "x-046",
-      "file": "images/x-046.png",
+      "file": "images/x/x-046.png",
       "label": "会社作ろ！",
       "use": "面白い事業案を見て一緒に起業しようと誘うときに。",
       "keywords": [
@@ -2176,7 +2176,7 @@
     },
     {
       "id": "x-047",
-      "file": "images/x-047.png",
+      "file": "images/x/x-047.png",
       "label": "独立しよ！",
       "use": "組織を離れて自分で仕事を始めようと誘うときに。",
       "keywords": [
@@ -2190,7 +2190,7 @@
     },
     {
       "id": "x-048",
-      "file": "images/x-048.png",
+      "file": "images/x/x-048.png",
       "label": "まだ舞うんやで",
       "use": "苦境の相手にまだ諦めるなと発破をかけるときに。",
       "keywords": [
@@ -2201,6 +2201,1374 @@
         "ここからや"
       ],
       "group": "X の口癖"
+    },
+    {
+      "id": "meme-001",
+      "file": "images/memes/meme-001.png",
+      "label": "ですよね",
+      "use": "相手の意見に軽く同意するときに。",
+      "keywords": [
+        "ですよね",
+        "ですよねー",
+        "ですよねぇ",
+        "そうですよね"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-002",
+      "file": "images/memes/meme-002.png",
+      "label": "だいじ",
+      "use": "大切なことだと強調するときに。",
+      "keywords": [
+        "だいじ",
+        "大事",
+        "大切",
+        "重要"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-003",
+      "file": "images/memes/meme-003.png",
+      "label": "metoo",
+      "use": "自分も同じだと英語で軽く乗るときに。",
+      "keywords": [
+        "metoo",
+        "me too",
+        "同じく",
+        "自分もです"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-004",
+      "file": "images/memes/meme-004.png",
+      "label": "オナジク",
+      "use": "相手と同じ状況や意見だと伝えるときに。",
+      "keywords": [
+        "オナジク",
+        "おなじく",
+        "同じく",
+        "同意見"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-005",
+      "file": "images/memes/meme-005.png",
+      "label": "mjd",
+      "use": "信じられない知らせに驚くときに。",
+      "keywords": [
+        "mjd",
+        "マジで",
+        "まじで",
+        "マジだ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-006",
+      "file": "images/memes/meme-006.png",
+      "label": "い つ も の",
+      "use": "見慣れた展開やお約束が起きたときに。",
+      "keywords": [
+        "い つ も の",
+        "いつもの",
+        "いつも通り",
+        "お約束",
+        "恒例"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-007",
+      "file": "images/memes/meme-007.png",
+      "label": "つらみ",
+      "use": "地味につらい気持ちをこぼすときに。",
+      "keywords": [
+        "つらみ",
+        "辛み",
+        "つらい",
+        "しんどい"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-008",
+      "file": "images/memes/meme-008.png",
+      "label": "タノムタノム",
+      "use": "うまくいってくれと祈るときに。",
+      "keywords": [
+        "タノムタノム",
+        "頼む",
+        "たのむ",
+        "祈る",
+        "お願いします"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-009",
+      "file": "images/memes/meme-009.png",
+      "label": "マッテル",
+      "use": "発売や続報を楽しみに待つときに。",
+      "keywords": [
+        "マッテル",
+        "待ってる",
+        "待ってます",
+        "待機"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-010",
+      "file": "images/memes/meme-010.png",
+      "label": "ワカル",
+      "use": "深く共感するときに。",
+      "keywords": [
+        "ワカル",
+        "わかる",
+        "分かる",
+        "わかりみ",
+        "共感"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-011",
+      "file": "images/memes/meme-011.png",
+      "label": "アカン",
+      "use": "まずい状況やうまくいかなかったときに。",
+      "keywords": [
+        "アカン",
+        "あかん",
+        "あかんかった",
+        "まずい",
+        "ダメだった"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-012",
+      "file": "images/memes/meme-012.png",
+      "label": "やば",
+      "use": "すごすぎる、またはまずいと感じたときに。",
+      "keywords": [
+        "やば",
+        "やばい",
+        "ヤバい",
+        "ヤバイ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-013",
+      "file": "images/memes/meme-013.png",
+      "label": "むくり",
+      "use": "いま起きたと知らせるときに。",
+      "keywords": [
+        "むくり",
+        "起きた",
+        "おきた",
+        "起床",
+        "目が覚めた"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-014",
+      "file": "images/memes/meme-014.png",
+      "label": "gkbr",
+      "use": "怖い話や恐ろしい結果に震えるときに。",
+      "keywords": [
+        "gkbr",
+        "ガクブル",
+        "怖い",
+        "こわい",
+        "震える"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-015",
+      "file": "images/memes/meme-015.png",
+      "label": "ねるぽ",
+      "use": "これから寝ると告げるときに。",
+      "keywords": [
+        "ねるぽ",
+        "寝る",
+        "ねる",
+        "おやすみ",
+        "寝ます"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-016",
+      "file": "images/memes/meme-016.png",
+      "label": "はらへり",
+      "use": "お腹が減ったときに。",
+      "keywords": [
+        "はらへり",
+        "はらへった",
+        "腹減った",
+        "お腹すいた",
+        "空腹"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-017",
+      "file": "images/memes/meme-017.png",
+      "label": "ぽんぽんぺいん",
+      "use": "お腹が痛いときに。",
+      "keywords": [
+        "ぽんぽんぺいん",
+        "おなかいたい",
+        "お腹痛い",
+        "腹痛",
+        "胃が痛い"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-018",
+      "file": "images/memes/meme-018.png",
+      "label": "おなかいっぱい",
+      "use": "食べすぎて満腹のときに。",
+      "keywords": [
+        "おなかいっぱい",
+        "お腹いっぱい",
+        "満腹",
+        "たべすぎた",
+        "食べ過ぎ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-019",
+      "file": "images/memes/meme-019.png",
+      "label": "あさめし",
+      "use": "朝ごはんを食べるときに。",
+      "keywords": [
+        "あさめし",
+        "朝飯",
+        "朝ごはん",
+        "あさごはん",
+        "朝食"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-020",
+      "file": "images/memes/meme-020.png",
+      "label": "ばんめし",
+      "use": "晩ごはんを食べるときに。",
+      "keywords": [
+        "ばんめし",
+        "晩飯",
+        "晩ごはん",
+        "夕飯",
+        "夕食"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-021",
+      "file": "images/memes/meme-021.png",
+      "label": "おひるね",
+      "use": "昼寝をする、昼寝していたときに。",
+      "keywords": [
+        "おひるね",
+        "昼寝",
+        "お昼寝",
+        "うたた寝",
+        "仮眠"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-022",
+      "file": "images/memes/meme-022.png",
+      "label": "サウナ上がり候",
+      "use": "サウナや風呂でととのったときに。",
+      "keywords": [
+        "サウナ上がり候",
+        "サウナ",
+        "ととのった",
+        "整った",
+        "水風呂"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-023",
+      "file": "images/memes/meme-023.png",
+      "label": "にゃーん",
+      "use": "特に意味なく鳴きたい、現実逃避したいときに。",
+      "keywords": [
+        "にゃーん",
+        "にゃん",
+        "ニャーン",
+        "猫"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-024",
+      "file": "images/memes/meme-024.png",
+      "label": "オハヨーハヨ",
+      "use": "元気な朝の挨拶に。",
+      "keywords": [
+        "オハヨーハヨ",
+        "おはよう",
+        "おはよー",
+        "おはようございます"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-025",
+      "file": "images/memes/meme-025.png",
+      "label": "なにそれこわい",
+      "use": "得体の知れない話に引くときに。",
+      "keywords": [
+        "なにそれこわい",
+        "何それ怖い",
+        "こわい",
+        "怖すぎ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-026",
+      "file": "images/memes/meme-026.png",
+      "label": "合掌",
+      "use": "失敗や終了した物事を静かに悼むときに。",
+      "keywords": [
+        "合掌",
+        "ご愁傷様",
+        "南無",
+        "終了のお知らせ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-027",
+      "file": "images/memes/meme-027.png",
+      "label": "いのちだいじに",
+      "use": "無理をしている人や自分を気遣うときに。",
+      "keywords": [
+        "いのちだいじに",
+        "命大事に",
+        "お大事に",
+        "無理しないで",
+        "体調"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-028",
+      "file": "images/memes/meme-028.png",
+      "label": "wktk",
+      "use": "これから起きることにわくわくするときに。",
+      "keywords": [
+        "wktk",
+        "ワクテカ",
+        "わくわく",
+        "楽しみ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-029",
+      "file": "images/memes/meme-029.png",
+      "label": "ふいた",
+      "use": "思わず笑ってしまったときに。",
+      "keywords": [
+        "ふいた",
+        "吹いた",
+        "笑った",
+        "わろた"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-030",
+      "file": "images/memes/meme-030.png",
+      "label": "スヤァ",
+      "use": "気持ちよく寝落ちするときに。",
+      "keywords": [
+        "スヤァ",
+        "すやぁ",
+        "寝落ち",
+        "爆睡"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-031",
+      "file": "images/memes/meme-031.png",
+      "label": "救いがない",
+      "use": "どうにもならない悲惨な話に。",
+      "keywords": [
+        "救いがない",
+        "救いようがない",
+        "絶望",
+        "詰んだ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-032",
+      "file": "images/memes/meme-032.png",
+      "label": "かなしみ",
+      "use": "悲しい出来事に静かに落ち込むときに。",
+      "keywords": [
+        "かなしみ",
+        "悲しみ",
+        "かなしい",
+        "悲しい"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-033",
+      "file": "images/memes/meme-033.png",
+      "label": "しゅごい",
+      "use": "圧倒されて語彙が溶けたときに。",
+      "keywords": [
+        "しゅごい",
+        "すごい",
+        "凄い",
+        "しゅごすぎ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-034",
+      "file": "images/memes/meme-034.png",
+      "label": "これ ofこれ",
+      "use": "まさにこれだと最大級に同意するときに。",
+      "keywords": [
+        "これ ofこれ",
+        "これオブこれ",
+        "まさにこれ",
+        "これなんよ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-035",
+      "file": "images/memes/meme-035.png",
+      "label": "謎すぎる",
+      "use": "意味や理由がわからないときに。",
+      "keywords": [
+        "謎すぎる",
+        "謎",
+        "なぞ",
+        "不可解",
+        "意味がわからない"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-036",
+      "file": "images/memes/meme-036.png",
+      "label": "勿体ない",
+      "use": "使い切れない、惜しいと感じるときに。",
+      "keywords": [
+        "勿体ない",
+        "もったいない",
+        "惜しい",
+        "余ってる"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-037",
+      "file": "images/memes/meme-037.png",
+      "label": "ほしい！",
+      "use": "欲しいものを見つけたときに。",
+      "keywords": [
+        "ほしい！",
+        "欲しい",
+        "ほしぃ",
+        "欲しすぎる",
+        "買いたい"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-038",
+      "file": "images/memes/meme-038.png",
+      "label": "高すぎる",
+      "use": "値段が高くて驚くときに。",
+      "keywords": [
+        "高すぎる",
+        "高い",
+        "たかい",
+        "お高い",
+        "値上げ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-039",
+      "file": "images/memes/meme-039.png",
+      "label": "お安い！",
+      "use": "お買い得なものを見つけたときに。",
+      "keywords": [
+        "お安い！",
+        "安い",
+        "安すぎ",
+        "格安",
+        "セール",
+        "割引"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-040",
+      "file": "images/memes/meme-040.png",
+      "label": "火の玉ストレート",
+      "use": "遠慮のない正論や直球の発言に。",
+      "keywords": [
+        "火の玉ストレート",
+        "直球",
+        "ど真ん中",
+        "正論",
+        "ドストレート"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-041",
+      "file": "images/memes/meme-041.png",
+      "label": "伸び代",
+      "use": "まだ成長できる、改善の余地があるときに。",
+      "keywords": [
+        "伸び代",
+        "伸びしろ",
+        "のびしろ",
+        "成長",
+        "改善の余地"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-042",
+      "file": "images/memes/meme-042.png",
+      "label": "せやで",
+      "use": "関西弁で軽く肯定するときに。",
+      "keywords": [
+        "せやで",
+        "せやな",
+        "そうやで",
+        "そうだよ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-043",
+      "file": "images/memes/meme-043.png",
+      "label": "闘争を求める",
+      "use": "戦いたい、挑みたい気分のときに。",
+      "keywords": [
+        "闘争を求める",
+        "身体は闘争を求める",
+        "闘争",
+        "戦いたい",
+        "血が騒ぐ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-044",
+      "file": "images/memes/meme-044.png",
+      "label": "リセットきた！",
+      "use": "利用枠や制限がリセットされたときに。",
+      "keywords": [
+        "リセットきた！",
+        "リセットされた",
+        "リセット",
+        "枠が回復",
+        "復活した"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-045",
+      "file": "images/memes/meme-045.png",
+      "label": "トークン溶けた",
+      "use": "トークンや利用枠を使い切ったときに。",
+      "keywords": [
+        "トークン溶けた",
+        "トークン",
+        "溶けた",
+        "溶かした",
+        "枯渇",
+        "使い切った"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-046",
+      "file": "images/memes/meme-046.png",
+      "label": "無限に回す",
+      "use": "処理やエージェントを延々と動かすときに。",
+      "keywords": [
+        "無限に回す",
+        "無限ループ",
+        "ぶん回す",
+        "回し続ける",
+        "回しまくる"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-047",
+      "file": "images/memes/meme-047.png",
+      "label": "収益こない",
+      "use": "収益や入金が来ないときに。",
+      "keywords": [
+        "収益こない",
+        "収益",
+        "入金まだ",
+        "振り込まれない",
+        "インプ"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-048",
+      "file": "images/memes/meme-048.png",
+      "label": "並列で殴る",
+      "use": "数や並列実行の力で解決するときに。",
+      "keywords": [
+        "並列で殴る",
+        "並列",
+        "物量",
+        "力技",
+        "マルチエージェント"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-049",
+      "file": "images/memes/meme-049.png",
+      "label": "悩ましい",
+      "use": "どちらにするか決めきれないときに。",
+      "keywords": [
+        "悩ましい",
+        "悩む",
+        "迷う",
+        "どっちも",
+        "決められない"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-050",
+      "file": "images/memes/meme-050.png",
+      "label": "とても良い",
+      "use": "良さをしみじみ認めるときに。",
+      "keywords": [
+        "とても良い",
+        "とてもよい",
+        "良い感じ",
+        "いい感じ",
+        "すてき"
+      ],
+      "group": "X の口癖 2"
+    },
+    {
+      "id": "meme-051",
+      "file": "images/memes/meme-051.png",
+      "label": "完全に理解した",
+      "use": "少し触っただけで分かった気になったときに。",
+      "keywords": [
+        "完全に理解した",
+        "完全に理解",
+        "理解した",
+        "わかった気"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-052",
+      "file": "images/memes/meme-052.png",
+      "label": "なにもわからん",
+      "use": "調べるほど分からなくなったときに。",
+      "keywords": [
+        "なにもわからん",
+        "何もわからん",
+        "なにもわからない",
+        "何もわからない",
+        "わからん"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-053",
+      "file": "images/memes/meme-053.png",
+      "label": "チョットデキル",
+      "use": "謙遜しながら実力をにおわせるときに。",
+      "keywords": [
+        "チョットデキル",
+        "ちょっとできる",
+        "完全に理解",
+        "得意"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-054",
+      "file": "images/memes/meme-054.png",
+      "label": "ヨシ！",
+      "use": "確認したつもりで進めるときに。",
+      "keywords": [
+        "ヨシ！",
+        "よし",
+        "確認ヨシ",
+        "ご安全に",
+        "問題なし"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-055",
+      "file": "images/memes/meme-055.png",
+      "label": "知らんけど",
+      "use": "言い切ったあとで責任を逃れるときに。",
+      "keywords": [
+        "知らんけど",
+        "しらんけど",
+        "多分",
+        "たぶん",
+        "かもしれない"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-056",
+      "file": "images/memes/meme-056.png",
+      "label": "ぴえん",
+      "use": "ちょっと悲しい、甘えたいときに。",
+      "keywords": [
+        "ぴえん",
+        "ぱおん",
+        "泣いちゃう",
+        "かなしい"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-057",
+      "file": "images/memes/meme-057.png",
+      "label": "優勝した",
+      "use": "おいしいものや最高の体験で満たされたときに。",
+      "keywords": [
+        "優勝した",
+        "優勝",
+        "最高だった",
+        "勝利"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-058",
+      "file": "images/memes/meme-058.png",
+      "label": "尊い",
+      "use": "推しや美しいものに感極まったときに。",
+      "keywords": [
+        "尊い",
+        "とうとい",
+        "尊すぎ",
+        "推し"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-059",
+      "file": "images/memes/meme-059.png",
+      "label": "てぇてぇ",
+      "use": "仲の良さにほっこりするときに。",
+      "keywords": [
+        "てぇてぇ",
+        "てえてえ",
+        "尊い",
+        "仲良し"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-060",
+      "file": "images/memes/meme-060.png",
+      "label": "沼",
+      "use": "趣味や作品から抜け出せないときに。",
+      "keywords": [
+        "沼",
+        "沼った",
+        "ハマった",
+        "抜け出せない",
+        "沼にはまる"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-061",
+      "file": "images/memes/meme-061.png",
+      "label": "エモい",
+      "use": "懐かしさや情緒に心が動いたときに。",
+      "keywords": [
+        "エモい",
+        "エモ",
+        "エモすぎ",
+        "懐かしすぎる",
+        "なつかしい"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-062",
+      "file": "images/memes/meme-062.png",
+      "label": "勝ち確定な",
+      "use": "勝利や成功を確信したときに。",
+      "keywords": [
+        "勝ち確定な",
+        "確定な",
+        "勝ち確",
+        "勝った",
+        "勝利確定"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-063",
+      "file": "images/memes/meme-063.png",
+      "label": "グエー死んだンゴ",
+      "use": "派手にやられた、力尽きたときに。",
+      "keywords": [
+        "グエー死んだンゴ",
+        "死んだンゴ",
+        "グエー",
+        "死んだ",
+        "やられた"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-064",
+      "file": "images/memes/meme-064.png",
+      "label": "成仏してクレメンス",
+      "use": "終わった物事を明るく送り出すときに。",
+      "keywords": [
+        "成仏してクレメンス",
+        "成仏",
+        "クレメンス",
+        "供養"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-065",
+      "file": "images/memes/meme-065.png",
+      "label": "ドパガキ",
+      "use": "刺激を求めて待てない自分を笑うときに。",
+      "keywords": [
+        "ドパガキ",
+        "ドーパミン",
+        "ショート動画",
+        "待てない",
+        "スマホ依存"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-066",
+      "file": "images/memes/meme-066.png",
+      "label": "ドパい",
+      "use": "刺激が強くて気持ちよすぎるときに。",
+      "keywords": [
+        "ドパい",
+        "ドーパミン",
+        "脳汁",
+        "気持ちいい",
+        "刺激的"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-067",
+      "file": "images/memes/meme-067.png",
+      "label": "好きすぎて滅",
+      "use": "好きすぎて耐えられないときに。",
+      "keywords": [
+        "好きすぎて滅",
+        "滅",
+        "好きすぎる",
+        "大好きすぎ",
+        "しぬ"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-068",
+      "file": "images/memes/meme-068.png",
+      "label": "エッホエッホ",
+      "use": "急いで伝えに行く、せっせと働くときに。",
+      "keywords": [
+        "エッホエッホ",
+        "えっほえっほ",
+        "伝えなきゃ",
+        "急いで",
+        "走る"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-069",
+      "file": "images/memes/meme-069.png",
+      "label": "それあなたの感想ですよね",
+      "use": "根拠のない断定を冗談で返すときに。",
+      "keywords": [
+        "それあなたの感想ですよね",
+        "感想ですよね",
+        "あなたの感想",
+        "データあるんですか",
+        "論破"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-070",
+      "file": "images/memes/meme-070.png",
+      "label": "草超えて森",
+      "use": "笑いを超えて大笑いするときに。",
+      "keywords": [
+        "草超えて森",
+        "大草原",
+        "草生える",
+        "草",
+        "爆笑"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-071",
+      "file": "images/memes/meme-071.png",
+      "label": "解釈一致",
+      "use": "思い描いていた通りで納得したときに。",
+      "keywords": [
+        "解釈一致",
+        "解釈通り",
+        "イメージ通り",
+        "期待通り"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-072",
+      "file": "images/memes/meme-072.png",
+      "label": "情報量が多い",
+      "use": "一度に色々ありすぎて処理できないときに。",
+      "keywords": [
+        "情報量が多い",
+        "情報量",
+        "追いつかない",
+        "盛りだくさん",
+        "ツッコミどころ"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-073",
+      "file": "images/memes/meme-073.png",
+      "label": "語彙力…",
+      "use": "すごすぎて言葉が出ないときに。",
+      "keywords": [
+        "語彙力…",
+        "語彙力",
+        "言葉にならない",
+        "言語化できない",
+        "やばいしか"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-074",
+      "file": "images/memes/meme-074.png",
+      "label": "宇宙を感じた",
+      "use": "理解を超えた話に思考が止まったときに。",
+      "keywords": [
+        "宇宙を感じた",
+        "宇宙",
+        "理解不能",
+        "思考停止",
+        "意味不明"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-075",
+      "file": "images/memes/meme-075.png",
+      "label": "スン…",
+      "use": "一気に冷めた、無表情になったときに。",
+      "keywords": [
+        "スン…",
+        "真顔",
+        "冷めた",
+        "無の顔",
+        "スンッ"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-076",
+      "file": "images/memes/meme-076.png",
+      "label": "風呂キャン",
+      "use": "面倒で風呂をさぼるときに。",
+      "keywords": [
+        "風呂キャン",
+        "風呂キャンセル",
+        "風呂キャンセル界隈",
+        "風呂めんどい",
+        "お風呂入りたくない"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-077",
+      "file": "images/memes/meme-077.png",
+      "label": "メロい",
+      "use": "魅力的すぎて夢中になるときに。",
+      "keywords": [
+        "メロい",
+        "メロすぎ",
+        "メロメロ",
+        "惚れる",
+        "かっこよすぎ"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-078",
+      "file": "images/memes/meme-078.png",
+      "label": "ビジュ良い！",
+      "use": "見た目が良い、決まっているときに。",
+      "keywords": [
+        "ビジュ良い！",
+        "ビジュいい",
+        "ビジュ良すぎ",
+        "見た目が良い",
+        "かっこいい"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-079",
+      "file": "images/memes/meme-079.png",
+      "label": "もうええでしょう",
+      "use": "長い話や議論を切り上げたいときに。",
+      "keywords": [
+        "もうええでしょう",
+        "もうええ",
+        "もういいでしょ",
+        "いい加減",
+        "しつこい"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-080",
+      "file": "images/memes/meme-080.png",
+      "label": "チピチピチャパチャパ",
+      "use": "浮かれて踊りたいときに。",
+      "keywords": [
+        "チピチピチャパチャパ",
+        "チピチピ",
+        "チャパチャパ",
+        "踊る",
+        "ダンス"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-081",
+      "file": "images/memes/meme-081.png",
+      "label": "人の心とかないんか",
+      "use": "無慈悲な仕打ちを冗談で責めるときに。",
+      "keywords": [
+        "人の心とかないんか",
+        "人の心",
+        "無慈悲",
+        "ひどい",
+        "鬼畜"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-082",
+      "file": "images/memes/meme-082.png",
+      "label": "領域展開",
+      "use": "自分の得意な場に持ち込むときに。",
+      "keywords": [
+        "領域展開",
+        "領域",
+        "本気モード",
+        "必殺",
+        "俺のターン"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-083",
+      "file": "images/memes/meme-083.png",
+      "label": "全集中",
+      "use": "一つのことに集中するときに。",
+      "keywords": [
+        "全集中",
+        "集中",
+        "本気",
+        "呼吸",
+        "没頭"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-084",
+      "file": "images/memes/meme-084.png",
+      "label": "なんとかなれー！",
+      "use": "最後は運任せで押し切るときに。",
+      "keywords": [
+        "なんとかなれー！",
+        "なんとかなれ",
+        "なんとかなる",
+        "ええいままよ",
+        "運任せ"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-085",
+      "file": "images/memes/meme-085.png",
+      "label": "5000兆円欲しい！",
+      "use": "とにかく大金が欲しいときに。",
+      "keywords": [
+        "5000兆円欲しい！",
+        "5000兆円",
+        "お金欲しい",
+        "大金",
+        "宝くじ"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-086",
+      "file": "images/memes/meme-086.png",
+      "label": "そだねー",
+      "use": "のんびり同意するときに。",
+      "keywords": [
+        "そだねー",
+        "そうだね",
+        "そだね",
+        "そうですね"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-087",
+      "file": "images/memes/meme-087.png",
+      "label": "密です",
+      "use": "混みすぎ、詰め込みすぎのときに。",
+      "keywords": [
+        "密です",
+        "密",
+        "混んでる",
+        "満員",
+        "人が多い"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-088",
+      "file": "images/memes/meme-088.png",
+      "label": "お前もペンギンにならないか",
+      "use": "仲間や沼に誘うときに。",
+      "keywords": [
+        "お前もペンギンにならないか",
+        "ならないか",
+        "仲間になろう",
+        "勧誘",
+        "ペンギン"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-089",
+      "file": "images/memes/meme-089.png",
+      "label": "なぁぜなぁぜ？",
+      "use": "納得いかないことをかわいく尋ねるときに。",
+      "keywords": [
+        "なぁぜなぁぜ？",
+        "なぜ",
+        "なんで",
+        "どうして"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-090",
+      "file": "images/memes/meme-090.png",
+      "label": "そうはならんやろ",
+      "use": "ありえない展開に突っ込むときに。",
+      "keywords": [
+        "そうはならんやろ",
+        "ならんやろ",
+        "そうはならない",
+        "ありえない",
+        "なんでそうなる"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-091",
+      "file": "images/memes/meme-091.png",
+      "label": "なっとるやろがい",
+      "use": "実際にそうなっていると言い返すときに。",
+      "keywords": [
+        "なっとるやろがい",
+        "なってる",
+        "なっとる",
+        "現実",
+        "実際なってる"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-092",
+      "file": "images/memes/meme-092.png",
+      "label": "対よろ",
+      "use": "勝負や共同作業を始める挨拶に。",
+      "keywords": [
+        "対よろ",
+        "対戦よろしく",
+        "よろしくお願いします",
+        "いざ勝負"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-093",
+      "file": "images/memes/meme-093.png",
+      "label": "対あり",
+      "use": "勝負ややり取りを終える挨拶に。",
+      "keywords": [
+        "対あり",
+        "対戦ありがとうございました",
+        "ありがとうございました",
+        "いい勝負"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-094",
+      "file": "images/memes/meme-094.png",
+      "label": "脳が焼かれた",
+      "use": "強烈な作品や体験に心を奪われたときに。",
+      "keywords": [
+        "脳が焼かれた",
+        "脳を焼かれ",
+        "脳焼き",
+        "衝撃を受けた",
+        "忘れられない"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-095",
+      "file": "images/memes/meme-095.png",
+      "label": "いいぞもっとやれ",
+      "use": "面白い流れをあおって応援するときに。",
+      "keywords": [
+        "いいぞもっとやれ",
+        "もっとやれ",
+        "いいぞ",
+        "続けろ"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-096",
+      "file": "images/memes/meme-096.png",
+      "label": "ワイトもそう思います",
+      "use": "他人の意見にしれっと乗るときに。",
+      "keywords": [
+        "ワイトもそう思います",
+        "そう思います",
+        "ワイト",
+        "同意",
+        "同感"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-097",
+      "file": "images/memes/meme-097.png",
+      "label": "映え",
+      "use": "写真映えするものを見つけたときに。",
+      "keywords": [
+        "映え",
+        "ばえ",
+        "映える",
+        "インスタ映え",
+        "写真"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-098",
+      "file": "images/memes/meme-098.png",
+      "label": "諸説あり",
+      "use": "断言を避けて予防線を張るときに。",
+      "keywords": [
+        "諸説あり",
+        "諸説",
+        "異論は認める",
+        "という説",
+        "らしい"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-099",
+      "file": "images/memes/meme-099.png",
+      "label": "ショートスリーパー",
+      "use": "寝不足や夜更かしのときに。",
+      "keywords": [
+        "ショートスリーパー",
+        "寝不足",
+        "睡眠時間",
+        "3時間睡眠",
+        "徹夜",
+        "夜更かし"
+      ],
+      "group": "ネットミーム"
+    },
+    {
+      "id": "meme-100",
+      "file": "images/memes/meme-100.png",
+      "label": "すこ",
+      "use": "軽く好きだと伝えるときに。",
+      "keywords": [
+        "すこ",
+        "好き",
+        "すき",
+        "すこすこ"
+      ],
+      "group": "ネットミーム"
     }
   ]
 }
